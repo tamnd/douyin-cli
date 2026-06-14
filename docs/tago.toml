@@ -1,5 +1,5 @@
 title       = "douyin"
-baseURL     = "https://douyin-cli-cli.tamnd.com/"
+baseURL     = "https://douyin-cli.tamnd.com/"
 description = "Browse Douyin hot search trending topics (抖音热搜)"
 contentDir  = "content"
 outputDir   = "public"
@@ -7,4 +7,4 @@ theme       = "tago-doks"
 syntaxHighlight = "true"
 
 [params]
-github = "https://github.com/tamnd/douyin-cli-cli"
+github = "https://github.com/tamnd/douyin-cli"

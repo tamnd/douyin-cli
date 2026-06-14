@@ -1,4 +1,4 @@
-// Command douyin is a single-binary command line for douyin-cli.
+// Command douyin is the single-binary CLI for Douyin hot search trending topics.
 package main
 
 import (
@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	"github.com/charmbracelet/fang"
-	"github.com/tamnd/douyin-cli-cli/cli"
+	"github.com/tamnd/douyin-cli/cli"
 )
 
 func main() {
